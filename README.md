@@ -2,7 +2,7 @@
 
 A full-stack, real-time Kanban task management application built with the MERN stack and Socket.io.
 
-![TaskFlow](https://img.shields.io/badge/Stack-MERN-6366f1?style=flat-square) ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square) ![Node](https://img.shields.io/badge/Node-%3E%3D18-brightgreen?style=flat-square)
+![TaskFlow](https://img.shields.io/badge/Stack-MERN-6366f1?style=flat-square) ![Node](https://img.shields.io/badge/Node-%3E%3D18-brightgreen?style=flat-square)
 
 ---
 
