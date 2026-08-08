@@ -124,6 +124,3 @@ pm start
 
 ---
 
-## 📄 License
-
-MIT © 2026 — Built with ❤️ using the MERN stack
